@@ -1,0 +1,19 @@
+Start testing: Dec 31 01:45 EAT
+----------------------------------------------------------
+1/1 Testing: parallax
+1/1 Test: parallax
+Command: "/home/iann/Documents/parallax-chess/build/release/parallax-tests"
+Directory: /home/iann/Documents/parallax-chess
+"parallax" start time: Dec 31 01:45 EAT
+Output:
+----------------------------------------------------------
+0 failure(s)
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"parallax" end time: Dec 31 01:45 EAT
+"parallax" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 31 01:45 EAT

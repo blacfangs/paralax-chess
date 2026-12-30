@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG "CMakeFiles/parallax-chess.dir/src/main.cpp.o" -o parallax-chess  libparallax_core.a 

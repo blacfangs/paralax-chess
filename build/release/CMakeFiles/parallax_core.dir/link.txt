@@ -1,0 +1,2 @@
+/usr/bin/ar qc libparallax_core.a CMakeFiles/parallax_core.dir/src/app.cpp.o CMakeFiles/parallax_core.dir/src/board_view.cpp.o CMakeFiles/parallax_core.dir/src/chess.cpp.o CMakeFiles/parallax_core.dir/src/game.cpp.o CMakeFiles/parallax_core.dir/src/terminal_posix.cpp.o CMakeFiles/parallax_core.dir/src/uci_engine_posix.cpp.o
+/usr/bin/ranlib libparallax_core.a
