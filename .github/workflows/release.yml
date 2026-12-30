@@ -1,0 +1,28 @@
+name: Release
+on:
+  push:
+    tags: ["v*.*.*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the tag matches VERSION
+        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+      - run: cmake --preset release
+      - run: cmake --build --preset release --parallel
+      - run: ctest --preset release
+      - name: Package
+        run: |
+          cd build/release
+          cpack
+          sha256sum parallax-chess-linux-x86_64.tar.gz *.deb > SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd build/release
+          gh release create "$GITHUB_REF_NAME" parallax-chess-linux-x86_64.tar.gz *.deb SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --generate-notes --verify-tag

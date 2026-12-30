@@ -1,0 +1,4 @@
+build/
+/parallax-chess
+/parallax-tests
+*.pgn
